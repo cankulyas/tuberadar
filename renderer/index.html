@@ -1,0 +1,21 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; img-src https://*.ytimg.com https://*.ggpht.com https://*.googleusercontent.com">
+  <title>TubeRadar</title>
+  <link rel="stylesheet" href="style.css">
+  <script type="module" src="../dist/renderer.js"></script>
+</head>
+<body>
+  <header><h1>TubeRadar</h1><button id="lang"></button></header>
+  <form id="keyform"><input id="key" type="password" autocomplete="off"><button data-t="save"></button></form>
+  <form id="form"><input id="query" required><button data-t="search"></button></form>
+  <p id="status" role="status"></p>
+  <div id="results"></div>
+  <button id="compare" data-t="compare" hidden></button>
+  <button id="clear" data-t="clear" hidden></button>
+  <main id="cards"></main>
+  <footer data-t="source"></footer>
+</body>
+</html>
